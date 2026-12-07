@@ -9,15 +9,16 @@ my own practice, [R2F](https://r2f.solutions), working remotely for teams across
 ## What I'm building
 
 - **[OpenStudio-Toolkit](https://github.com/roruizf/OpenStudio-Toolkit)**: read, compare and change OpenStudio
-  models and read EnergyPlus results from Python or the command line. Built to check the work of a modelling agent.
+  models and read EnergyPlus results from Python or the command line.
+  I started it before LLMs to speed up my own modelling; now it's also how I check changes made with AI.
 - **[OpenStudio-Colab](https://github.com/roruizf/OpenStudio-Colab)**: OpenStudio modelling workflows for Google Colab.
 - **[rt-chile](https://github.com/roruizf/rt-chile)**: Chile's building thermal regulation (OGUC 4.1.10, DS 15/2024)
-  as an open skill for AI coding agents. In Spanish.
-- **[openstudio-mcp-server](https://github.com/roruizf/openstudio-mcp-server)**: my first try (Dec 2025) at letting AI
-  assistants edit OpenStudio models through MCP. For a maintained server, use
+  as an open skill for Claude Code, Codex and similar tools. In Spanish.
+- **[openstudio-mcp-server](https://github.com/roruizf/openstudio-mcp-server)**: my first try (Dec 2025) at editing
+  OpenStudio models with AI through MCP. I've since moved to skills and scripts. For a maintained server, use
   [NatLabRockies/openstudio-mcp](https://github.com/NatLabRockies/openstudio-mcp).
 
-My rule for all of them: every change an agent makes has to be traceable and checkable by a person.
+My rule for all of them: every change made with AI has to be traceable and checkable by a person.
 
 ## Elsewhere
 
